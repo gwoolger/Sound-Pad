@@ -28,6 +28,8 @@ PCB is under 100mm x 100mm so qualifies for the JLCPCB $4 prototype discount
 
 Is a compact single piece case. Holds a 2 row set of 4 keyboard switches, and has a slooed upper shelf/plate for two rotary encoders and a screen.
 
+Have budgeted for a glue gun to glue the rotary encoders in place, as I could not find reliable dimensions for any, as they seem to differ, so just gluing it in semi permanently saves multiple purchases to JLC3DP, making it cheaper. Also doesn't help that cheap glue guns don't come with a UK plug, but its still cheaper to buy a plug and change an EU one to it.
+
 ![Case render](images/Case.png)
 
 ## Code
