@@ -1,5 +1,5 @@
-// Just the barebones skeleton definition before I finish the code in build week
-// Or might just use QMK or VIAL etc.
+// Just the barebones skeleton definition if anyone decides to use barebones code
+// Will just use QMK or Vial when I build it though
 
 #include <Arduino.h>
 
