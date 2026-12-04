@@ -12,6 +12,9 @@ All files needed to replicate it can be found in .\hardware. This includes the G
 ## PCB Design
 Has a fairly simple PCB designed mainly to connect keyboard switches to a microcontroller. Namely a rp2040 zero.
 
+The EasyEDA project .zip file can be found [here](hardware/EasyEDA_Project.zip).
+The [Schematic](hardware/Schematic.sch), [PCB Design](hardware/PCB_Design.json) and [Gerber](hardware/Gerber.zip) file can also be found in [hardware](hardware/)
+
 ### Schematic
 
 A fairly simple schematic so could be wired by hand. but would need some way to attach the switches.
@@ -22,13 +25,19 @@ A fairly simple schematic so could be wired by hand. but would need some way to 
 
 PCB is under 100mm x 100mm so qualifies for the JLCPCB $4 prototype discount
 
+![PCB Routing](images/PCB_routing.png)
+
+Routed so that there are no vias underneath the rp2040 zero, so it can be directly soldered on.
+
 ![PCB render](images/PCB_render.png)
+
+All external pins are also labelled for easier usage.
 
 ## Case
 
-Is a compact single piece case. Holds a 2 row set of 4 keyboard switches, and has a slooed upper shelf/plate for two rotary encoders and a screen.
+Is a compact single piece case. Holds a 2 row set of 4 keyboard switches, and has a sloped upper shelf/plate for two rotary encoders and a screen. 
 
-Have budgeted for a glue gun to glue the rotary encoders in place, as I could not find reliable dimensions for any, as they seem to differ, so just gluing it in semi permanently saves multiple purchases to JLC3DP, making it cheaper. Also doesn't help that cheap glue guns don't come with a UK plug, but its still cheaper to buy a plug and change an EU one to it.
+Files: [STEP file](hardware/Case.step) and [Fusion 360 file (.f3z)](hardware/Audio%20Macro%20Pad.f3z)
 
 ![Case render](images/Case.png)
 
