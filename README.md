@@ -58,7 +58,7 @@ Also has a barebones pin def in [main.cpp](code/main.cpp)
 
 Will total less than $100 for 2 pads. 1 for each hand - theyll just be duplicates.
 
-| Item | Why | Cost | Link |
+| Item | Description | Cost | Link |
 |---|---|---:|---|
 | Keyboard Switches | Connecting the PCB and keycaps | $9.39 | [AliExpress](https://www.aliexpress.com/item/1005006376024657.html) |
 | Keycaps | Going on top of the switches | $8.44 | [AliExpress](https://www.aliexpress.com/item/1005009364428646.html) |
@@ -73,6 +73,7 @@ Will total less than $100 for 2 pads. 1 for each hand - theyll just be duplicate
 | 60mm Fader B10K | Changing volume or pitch etc. | $9.25 | [AliExpress](https://www.aliexpress.com/item/1005009375810589.html) |
 | USB C to A cable | Connecting them to the PC | $7.76 | [AliExpress](https://www.aliexpress.com/item/1005007295024310.html) |
 | Tax & Shipping | For the whole order | $10.00 | — |
-
+| | | | |
+| **Total** | | **$96.18** | |
 
 Will have slightly different cart screenshots due to coupons etc. But will be roughly $96.18.
