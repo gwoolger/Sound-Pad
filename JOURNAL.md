@@ -523,3 +523,5 @@ Which will be even less when I eventually go to order due to coupons. (and there
 So my conclusion was that I think I will just go with JLC. And out of curiosity. I could get it CNC machined for only a tiny bit more at $40 ($140 with a $100 discount lol). Which I reckon I could probably fit into my budget. So nylon isnt excessive in this case
 
 ## The rest of the BOM
+
+Added the rest of the things into the Half Life BOM. And currently I'm at $88. But will probably need to pick up a few more things, Like I think I will need more usbc cables for the audio pads
