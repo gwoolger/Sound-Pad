@@ -1,5 +1,5 @@
 // Just the barebones skeleton definition if anyone decides to use barebones code
-// Will just use QMK or Vial when I build it though
+// Will be coding on CircuitPython though. Decided that over QMK or Vial.
 
 #include <Arduino.h>
 
@@ -27,9 +27,11 @@
 #define BTN1 14
 #define BTN2 15
 
+// Linear Potentiometers
+#define LPOT1 26
+#define LPOT2 27
+
 // Spare pins J1
-#define SPARE1 26
-#define SPARE2 27
 #define SPARE3 28
 #define SPARE4 29
 

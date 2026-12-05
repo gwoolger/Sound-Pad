@@ -12,6 +12,8 @@ All files needed to replicate it can be found in .\hardware. This includes the G
 ## PCB Design
 Has a fairly simple PCB designed mainly to connect keyboard switches to a microcontroller. Namely a rp2040 zero.
 
+It is fully compatiable with the sound pad case and the older audio macro pad case.
+
 The EasyEDA project .zip file can be found [here](hardware/EasyEDA_Project.zip).
 The [Schematic](hardware/Schematic.sch), [PCB Design](hardware/PCB_Design.json) and [Gerber](hardware/Gerber.zip) file can also be found in [hardware](hardware/)
 
@@ -37,32 +39,40 @@ All external pins are also labelled for easier usage.
 
 Is a compact single piece case. Holds a 2 row set of 4 keyboard switches, and has a sloped upper shelf/plate for two rotary encoders and a screen. 
 
-Files: [STEP file](hardware/Case.step) and [Fusion 360 file (.f3z)](hardware/Audio%20Macro%20Pad.f3z)
+Files: [STEP file](hardware/Case.step) and [Fusion 360 file (.f3z)](hardware/Sound%20Pad.f3z)
 
+Sound Pad case - newer version with Linear potentiometers
 ![Case render](images/Case.png)
+
+Audio Macro Pad case - older version
+![Case render](images/Case-old.png)
 
 ## Code
 
-Will likely configure with something like vial or qmk to output midi signals, so it is an "instrument". But has skeleton platformio pin defs in main.cpp.
+Coded in CircuitPython as it supports all the features of the device the best. [code.py](code/code.py). Will require initially flashing the rp2040 zero with circuit python, but after that, its much easier than any other options.
+
+Also has a barebones pin def in [main.cpp](code/main.cpp)
+
 
 ## BOM
 
 Will total less than $100 for 2 pads. 1 for each hand - theyll just be duplicates.
 
-| Item | Qty | Supplier | Cost/item | Total Cost | link |
-|---|---:|---|---:|---:|---|
-| Keyboard Switches | 1 | AliExpress | $9.06 | $9.06 | [link](https://www.aliexpress.com/item/1005006376024657.html?mp=1&pdp_npi=6%40dis%21USD%21USD+9.06%21USD+8.52%21%21USD+8.52%21%21%21%402103842a17925616571435669e0f55%2112000036949493875%21ct%21GB%218513385029%21%211%210%21) |
-| Keycaps | 2 | AliExpress | $4.22 | $8.44 | [link](https://www.aliexpress.com/item/1005009364428646.html?mp=1&pdp_npi=6%40dis%21USD%21USD+4.22%21USD+4.22%21%21USD+4.22%21%21%21%400b0fe08917925617141713066e0ef9%2112000048873877393%21ct%21GB%218513385029%21%211%210%21) |
-| 2pcs encoder knobs | 2 | AliExpress | $3.42 | $6.84 | [link](https://www.aliexpress.com/item/1005006063377230.html?mp=1&pdp_npi=6%40dis%21USD%21USD+3.42%21USD+3.42%21%21USD+3.42%21%21%21%400b0fe08917925617141713066e0ef9%2112000060167208476%21ct%21GB%218513385029%21%212%210%21&pdp_ext_f=%7B%22cart2PdpParams%22%3A%7B%22pdpBusinessMode%22%3A%22retail%22%7D%7D) |
-| 5pcs ec11 | 1 | AliExpress | $2.83 | $2.83 | [link](https://www.aliexpress.com/item/10000056483250.html?mp=1&pdp_npi=6%40dis%21USD%21USD+2.83%21USD+2.83%21%21USD+2.83%21%21%21%400b0fe08917925617600973704e0ef9%2112000046133170765%21ct%21GB%218513385029%21%211%210%21) |
-| Screen | 3 | AliExpress | $1.84 | $5.52 | [link](https://www.aliexpress.com/item/32709141534.html?mp=1&pdp_npi=6%40dis%21USD%21USD+1.84%21USD+1.84%21%21USD+1.84%21%21%21%400b0fe08917925617600973704e0ef9%2112000015830115736%21ct%21GB%218513385029%21%213%210%21) |
-| Gluer | 1 | AliExpress | $13.39 | $13.39 | [link](https://www.aliexpress.com/item/1005010440447447.html?mp=1&pdp_npi=6%40dis%21USD%21USD+26.78%21USD+13.39%21%21USD+13.39%21%21%21%400b0fe08917925617141713066e0ef9%2112000052419932648%21ct%21GB%218513385029%21%211%210%21) |
-| 3pcs rp2040 zero | 1 | AliExpress | $8.03 | $8.03 | [link](https://www.aliexpress.com/item/1005012511141182.html?mp=1&pdp_npi=6%40dis%21USD%21USD+8.03%21USD+8.03%21%21USD+8.03%21%21%21%400b0fe08917925617600973704e0ef9%2112000058603728665%21ct%21GB%218513385029%21%211%210%21) |
-| Speaker | 1 | AliExpress | $8.77 | $8.77 | [link](https://www.aliexpress.com/item/1005006807962595.html?mp=1&pdp_npi=6%40dis%21USD%21USD+8.73%21USD+4.37%21%21USD+4.37%21%21%21%400b0fe08917925617141713066e0ef9%2112000038372782445%21ct%21GB%218513385029%21%211%210%21) |
-| UK plug | 1 | AliExpress | $4.38 | $4.38 | [link](https://www.aliexpress.com/item/1005006808365132.html?mp=1&pdp_npi=6%40dis%21USD%21USD+4.38%21USD+4.38%21%21USD+4.38%21%21%21%400b0fe08917925617141713066e0ef9%2112000060848436181%21ct%21GB%218513385029%21%211%210%21) |
-| 5pcs PCB | 1 | JLCPCB | $4.00 | $4.00 | [link](https://jlcpcb.com) |
-| Case | 2 | JLC3DP | $8.53 | $17.06 | [link](https://jlc3dp.com) |
-| Estimated total shipping | 1 |  |  | $10.00 |  |
+| Item | Why | Cost | Link |
+|---|---|---:|---|
+| Keyboard Switches | Connecting the PCB and keycaps | $9.39 | [AliExpress](https://www.aliexpress.com/item/1005006376024657.html) |
+| Keycaps | Going on top of the switches | $8.44 | [AliExpress](https://www.aliexpress.com/item/1005009364428646.html) |
+| Encoder knobs | Going on the EC11's | $6.84 | [AliExpress](https://www.aliexpress.com/item/1005006063377230.html) |
+| 5pcs EC11 | Rotary encoding | $2.83 | [AliExpress](https://www.aliexpress.com/item/100000056483250.html) |
+| Screen | Displaying things | $5.52 | [AliExpress](https://www.aliexpress.com/item/32709141534.html) |
+| RP2040 Zero | Controlling everything | $8.03 | [AliExpress](https://www.aliexpress.com/item/1005012511141182.html) |
+| PCB | Connecting everything | $4.00 | [JLCPCB](https://jlcpcb.com) |
+| Case | Housing everything | $18.18 | [JLC3DP](https://jlc3dp.com) |
+| Silicon feet | So it doesn't slip or mark on a table | $3.01 | [AliExpress](https://www.aliexpress.com/item/1005006863717829.html) |
+| Fader knobs | To go on the linear potentiometers | $2.93 | [AliExpress](https://www.aliexpress.com/item/1005006305568808.html) |
+| 60mm Fader B10K | Changing volume or pitch etc. | $9.25 | [AliExpress](https://www.aliexpress.com/item/1005009375810589.html) |
+| USB C to A cable | Connecting them to the PC | $7.76 | [AliExpress](https://www.aliexpress.com/item/1005007295024310.html) |
+| Tax & Shipping | For the whole order | $10.00 | — |
 
 
-Will be slightly different cart screenshots due to coupons etc. But will be roughly $98.32
+Will have slightly different cart screenshots due to coupons etc. But will be roughly $96.18.
