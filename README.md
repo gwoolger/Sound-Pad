@@ -39,6 +39,8 @@ All external pins are also labelled for easier usage.
 
 Is a compact single piece case. Holds a 2 row set of 4 keyboard switches, and has a sloped upper shelf/plate for two rotary encoders and a screen. 
 
+Would be a similar price to bet from printing-legion, but much weaker. And would likely require another redeign to thicken everything. And make everything less compact.
+
 Files: [STEP file](hardware/Case.step) and [Fusion 360 file (.f3z)](hardware/Sound%20Pad.f3z)
 
 Sound Pad case - newer version with Linear potentiometers
