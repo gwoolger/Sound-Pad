@@ -48,7 +48,7 @@ Is a compact single piece case. Holds a 2 row set of 4 keyboard switches, and ha
 
 Would be a similar price to bet from printing-legion, but much weaker. And would likely require another redeign to thicken everything. And make everything less compact.
 
-A piece of thin hard plastic or card with dimensions 110mm x 68mm should also be cut to act as a bottom to the design. This is not included in the BOM, as paper is easily accessible.
+A piece of thin hard plastic or card with dimensions 110mm x 68mm should also be cut to act as a bottom to the design as a full seperate base part would be a completely unnecessary expense. This is not included in the BOM, as paper is easily accessible. To put it in the case, it simply needs to be bent slightly and squeezed under the tabs for the feet on the sides.
 
 Files: [STEP file](hardware/Case.step) and [Fusion 360 file (.f3z)](hardware/Sound%20Pad.f3z)
 
