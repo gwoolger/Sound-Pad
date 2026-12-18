@@ -2,11 +2,18 @@
 
 An instrument with precise rotary encoders for volume and frequency/pitch control.
 
-Will have a custom PCB and a custom case. Will also have keyboard switches akin to a macro pad, so it it multi use. e.g. could be used as an instrument, sound board, synth, macro pad etc.
+It is a project with a custom PCB and custom case. The PCB was designed in EasyEDA, and the case in Fusion360
 
 ## Repo layout
 
-All files needed to replicate it can be found in .\hardware. This includes the Gerber, schematic and PCB design files. \images contains images used in the documentation. Aside from the readme, other files are cloned from Half Life.
+All files needed to replicate it can be found in .\hardware. This includes the [PCB manufacturing file (Gerber)](hardware/Gerber.zip), the [EasyEDA project file](hardware/EasyEDA_Project.zip), which is in a ZIP file to be easily imported into the software.
+
+For those who have a dispostition to not even download zip files - (I get not wanting to unzip them), I have moved the pre existing seperate schematic and PCB design files into another folder of the same name as the zip folder which the EasyEDA export comes as, and is reccommended to open due to metadata etc.
+And thus if you wish to indepentently view the individual files, the [Schematic](hardware/EasyEDA_Project_files_unzipped/1-Schematic_Audio%20Macro%20Pad.json) and [PCB Design](hardware/EasyEDA_Project_files_unzipped/1-PCB_PCB_Audio%20Macro%20Pad.json) can also be found in the [hardware/EasyEDA_Project_files_unzipped/](hardware/EasyEDA_Project_files_unzipped/) folder.
+
+The [hardware/old](hardware/old%20(v1)/) folder contains the old completely seperate design files for the Version 1 design.
+
+[/images](/images/) contains images used in the documentation. Aside from the readme, other files are cloned from Half Life.
 
 
 ## PCB Design
@@ -37,9 +44,11 @@ All external pins are also labelled for easier usage.
 
 ## Case
 
-Is a compact single piece case. Holds a 2 row set of 4 keyboard switches, and has a sloped upper shelf/plate for two rotary encoders and a screen. 
+Is a compact single piece case. Holds a 2 row set of 4 keyboard switches, and has a sloped upper shelf/plate for two rotary encoders and a screen. Does not have a bottom due to it being unneeded and thus an unecessary price increase.
 
 Would be a similar price to bet from printing-legion, but much weaker. And would likely require another redeign to thicken everything. And make everything less compact.
+
+A piece of thin hard plastic or card with dimensions 110mm x 68mm should also be cut to act as a bottom to the design. This is not included in the BOM, as paper is easily accessible.
 
 Files: [STEP file](hardware/Case.step) and [Fusion 360 file (.f3z)](hardware/Sound%20Pad.f3z)
 
